@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <title>Corredores de Fórmula 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+      
+      <div id="header-placeholder"></div>
+          
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(72, 72, 72, 0.7), rgba(0,0,0,0.7)), 
+                        url('assets/f1-banner.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .card {
+            background-color: #1c1c1c;
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .section-title {
+            border-bottom: 3px solid red;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 40px;
+            color: #fff;
+        }
+
+        .card-title, .card-text, .card p strong {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+    <div>
+        <h1 class="display-4 fw-bold">Pilotos Destacados de la Fórmula 1</h1>
+        <p class="lead">Conoce a los corredores más emblemáticos de la temporada 2026</p>
+    </div>
+</section>
+
+<!-- ====== CORREDORES ====== -->
+<section class="py-5">
+    <div class="container text-center">
+        <h2 class="section-title">PILOTOS PRINCIPALES</h2>
+
+        <div class="row g-4 mt-4">
+
+            <!-- Lewis Hamilton -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg">
+                    <img src="assets/lew.jpeg" class="card-img-top" alt="Lewis Hamilton">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Lewis Hamilton</h5>
+                        <p class="card-text">
+                            Equipo: Mercedes AMG Petronas <br>
+                            Nacionalidad: Británico 🇬🇧
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Max Verstappen -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg">
+                    <img src="assets/max.jpeg" class="card-img-top" alt="Max Verstappen">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Max Verstappen</h5>
+                        <p class="card-text">
+                            Equipo: Red Bull Racing <br>
+                            Nacionalidad: Neerlandés 🇳🇱
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charles Leclerc -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg">
+                    <img src="assets/charles.jpg" class="card-img-top" alt="Charles Leclerc">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Charles Leclerc</h5>
+                        <p class="card-text">
+                            Equipo: Scuderia Ferrari <br>
+                            Nacionalidad: Monegasco 🇲🇨
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lando Norris -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg">
+                    <img src="assets/landon.jpeg" class="card-img-top" alt="Lando Norris">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Lando Norris</h5>
+                        <p class="card-text">
+                            Equipo: McLaren F1 Team <br>
+                            Nacionalidad: Británico 🇬🇧
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- George Russell -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg">
+                    <img src="assets/rusell.jpeg" class="card-img-top" alt="George Russell">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">George Russell</h5>
+                        <p class="card-text">
+                            Equipo: Mercedes AMG Petronas <br>
+                            Nacionalidad: Británico 🇬🇧
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sergio Pérez -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg">
+                    <img src="assets/perez.jpg" class="card-img-top" alt="Sergio Pérez">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Sergio Pérez</h5>
+                        <p class="card-text">
+                            Equipo: Red Bull Racing <br>
+                            Nacionalidad: Mexicano 🇲🇽
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-center py-3">
+    <p class="mb-0">© 2026 Sitio informativo de Fórmula 1</p>
+</footer>
+<!--Footer-->
+    <div id="footer-placeholder"></div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
